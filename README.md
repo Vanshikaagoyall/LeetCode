@@ -1,0 +1,52 @@
+
+# LeetCode Practice
+
+A collection of coding problems that I solve as part of my Data Structures and Algorithms (DSA) preparation.
+
+This repository documents my problem-solving journey, helps me track my progress, and strengthens my understanding of important DSA concepts.
+
+## 🎯 Objectives
+
+- Build strong problem-solving and logical thinking skills.
+- Develop a deeper understanding of Data Structures and Algorithms.
+- Improve time and space complexity analysis.
+- Prepare for technical interviews and coding assessments.
+- Maintain consistency through regular problem-solving practice.
+
+## 📚 Topics Covered
+
+- Arrays and Strings
+- Sliding Window
+- Two Pointers
+- Stack and Queue
+- Monotonic Stack
+- Linked Lists
+- Binary Trees
+- Hashing
+- Greedy Algorithms
+- Problem-Solving Patterns
+
+*Topics will be expanded as I progress.*
+
+## 📈 My Approach
+
+- Understand the problem and identify the underlying pattern.
+- Develop the logic independently before referring to solutions.
+- Focus on writing efficient and understandable solutions.
+- Analyse time and space complexity.
+- Revisit problems to strengthen concepts and improve implementation.
+
+## 🛠️ Practice Platforms
+
+- [LeetCode](https://leetcode.com/)
+- [TakeUForward - A2Z DSA Sheet](https://takeuforward.org/strivers-a2z-dsa-course/strivers-a2z-dsa-course-sheet-2/)
+
+## 🚀 Progress
+
+This repository is continuously updated as I solve more problems and explore new DSA concepts.
+
+**Consistency over perfection. One problem at a time!**
+
+---
+
+⭐ This repository represents my ongoing journey towards becoming a better problem solver and preparing for Software Development Engineering interviews.
