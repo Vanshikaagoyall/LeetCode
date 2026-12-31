@@ -50,3 +50,27 @@ This repository is continuously updated as I solve more problems and explore new
 ---
 
 ⭐ This repository represents my ongoing journey towards becoming a better problem solver and preparing for Software Development Engineering interviews.
+
+<!---LeetCode Topics Start-->
+# LeetCode Topics
+## Array
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0410-split-array-largest-sum](https://github.com/Vanshikaagoyall/LeetCode/tree/main/0410-split-array-largest-sum/) | Hard |
+## Binary Search
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0410-split-array-largest-sum](https://github.com/Vanshikaagoyall/LeetCode/tree/main/0410-split-array-largest-sum/) | Hard |
+## Dynamic Programming
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0410-split-array-largest-sum](https://github.com/Vanshikaagoyall/LeetCode/tree/main/0410-split-array-largest-sum/) | Hard |
+## Greedy
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0410-split-array-largest-sum](https://github.com/Vanshikaagoyall/LeetCode/tree/main/0410-split-array-largest-sum/) | Hard |
+## Prefix Sum
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0410-split-array-largest-sum](https://github.com/Vanshikaagoyall/LeetCode/tree/main/0410-split-array-largest-sum/) | Hard |
+<!---LeetCode Topics End-->
