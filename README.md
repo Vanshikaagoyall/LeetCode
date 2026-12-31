@@ -56,6 +56,7 @@ This repository is continuously updated as I solve more problems and explore new
 ## Hash Table
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0930-binary-subarrays-with-sum](https://github.com/Vanshikaagoyall/LeetCode/tree/main/0930-binary-subarrays-with-sum/) | Medium |
 | [1358-number-of-substrings-containing-all-three-characters](https://github.com/Vanshikaagoyall/LeetCode/tree/main/1358-number-of-substrings-containing-all-three-characters/) | Medium |
 ## String
 | Problem Name | Difficulty |
@@ -64,5 +65,14 @@ This repository is continuously updated as I solve more problems and explore new
 ## Sliding Window
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0930-binary-subarrays-with-sum](https://github.com/Vanshikaagoyall/LeetCode/tree/main/0930-binary-subarrays-with-sum/) | Medium |
 | [1358-number-of-substrings-containing-all-three-characters](https://github.com/Vanshikaagoyall/LeetCode/tree/main/1358-number-of-substrings-containing-all-three-characters/) | Medium |
+## Array
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0930-binary-subarrays-with-sum](https://github.com/Vanshikaagoyall/LeetCode/tree/main/0930-binary-subarrays-with-sum/) | Medium |
+## Prefix Sum
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0930-binary-subarrays-with-sum](https://github.com/Vanshikaagoyall/LeetCode/tree/main/0930-binary-subarrays-with-sum/) | Medium |
 <!---LeetCode Topics End-->
