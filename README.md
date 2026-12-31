@@ -50,3 +50,19 @@ This repository is continuously updated as I solve more problems and explore new
 ---
 
 ⭐ This repository represents my ongoing journey towards becoming a better problem solver and preparing for Software Development Engineering interviews.
+
+<!---LeetCode Topics Start-->
+# LeetCode Topics
+## Hash Table
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1358-number-of-substrings-containing-all-three-characters](https://github.com/Vanshikaagoyall/LeetCode/tree/main/1358-number-of-substrings-containing-all-three-characters/) | Medium |
+## String
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1358-number-of-substrings-containing-all-three-characters](https://github.com/Vanshikaagoyall/LeetCode/tree/main/1358-number-of-substrings-containing-all-three-characters/) | Medium |
+## Sliding Window
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1358-number-of-substrings-containing-all-three-characters](https://github.com/Vanshikaagoyall/LeetCode/tree/main/1358-number-of-substrings-containing-all-three-characters/) | Medium |
+<!---LeetCode Topics End-->
