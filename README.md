@@ -70,9 +70,18 @@ This repository is continuously updated as I solve more problems and explore new
 ## Array
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0078-subsets](https://github.com/Vanshikaagoyall/LeetCode/tree/main/0078-subsets/) | Medium |
 | [0930-binary-subarrays-with-sum](https://github.com/Vanshikaagoyall/LeetCode/tree/main/0930-binary-subarrays-with-sum/) | Medium |
 ## Prefix Sum
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0930-binary-subarrays-with-sum](https://github.com/Vanshikaagoyall/LeetCode/tree/main/0930-binary-subarrays-with-sum/) | Medium |
+## Backtracking
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0078-subsets](https://github.com/Vanshikaagoyall/LeetCode/tree/main/0078-subsets/) | Medium |
+## Bit Manipulation
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0078-subsets](https://github.com/Vanshikaagoyall/LeetCode/tree/main/0078-subsets/) | Medium |
 <!---LeetCode Topics End-->
