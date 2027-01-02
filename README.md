@@ -72,6 +72,7 @@ This repository is continuously updated as I solve more problems and explore new
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0039-combination-sum](https://github.com/Vanshikaagoyall/LeetCode/tree/main/0039-combination-sum/) | Medium |
+| [0040-combination-sum-ii](https://github.com/Vanshikaagoyall/LeetCode/tree/main/0040-combination-sum-ii/) | Medium |
 | [0078-subsets](https://github.com/Vanshikaagoyall/LeetCode/tree/main/0078-subsets/) | Medium |
 | [0930-binary-subarrays-with-sum](https://github.com/Vanshikaagoyall/LeetCode/tree/main/0930-binary-subarrays-with-sum/) | Medium |
 ## Prefix Sum
@@ -83,6 +84,7 @@ This repository is continuously updated as I solve more problems and explore new
 | ------- | ------- |
 | [0022-generate-parentheses](https://github.com/Vanshikaagoyall/LeetCode/tree/main/0022-generate-parentheses/) | Medium |
 | [0039-combination-sum](https://github.com/Vanshikaagoyall/LeetCode/tree/main/0039-combination-sum/) | Medium |
+| [0040-combination-sum-ii](https://github.com/Vanshikaagoyall/LeetCode/tree/main/0040-combination-sum-ii/) | Medium |
 | [0078-subsets](https://github.com/Vanshikaagoyall/LeetCode/tree/main/0078-subsets/) | Medium |
 ## Bit Manipulation
 | Problem Name | Difficulty |
